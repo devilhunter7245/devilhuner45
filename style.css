@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.div1{
+    position: sticky;
+    top: 0;
+    font-family: Manrope;
+    z-index: 1;
+}
+
+nav{
+    background-color: #fff;
+}
+
+.nav-link{
+    font-weight: 500;
+    font-size: 15px;
+    color: black !important;
+    cursor: pointer;
+}
+
+
+.btn1{
+    border-radius: 5px;
+    margin: 2px 20px;
+}
+
+.dropdown-menu{
+    border-radius: 10px;
+    width: 240px;
+    height: auto;
+}
+
+.div2{
+    position: relative;
+    top: 100px;
+    left: 10px;
+    font-family: Manrope;
+}
+
+.repo{
+    font-weight: 600;
+}
+
+.rep{
+    line-height: 70px;
+    font-size: 50px;
+    color: #1893f7;
+    font-weight: 700;
+}
+
+.rep1{
+    font-size: 22px;
+    color: #000;
+    font-weight: 400;
+}
+
+.par{
+    letter-spacing: 1px;
+    padding-top: 10px;
+    line-height: 30px;
+}
+
+.bank{
+    padding-bottom: 10px;
+}
+
+.vidio{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.div3{
+    position: relative;
+    top: 150px;
+    background-color: #000;
+    height: 450px;
+    padding-top: 80px;
+}
+
+.fer1{
+    color: white;
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 60px;
+}
+
+.fer{
+    color: #3187d5;
+    font-size: 50px;
+    padding-bottom: 50px;
+
+}
+
+.div4{
+    position: relative;
+    top: 200px;
+    padding-bottom: 100px;
+}
+
+.pdf{
+    position: absolute;
+    top: 0;
+    right: 0;
+    text-align: end;
+    font-size: 30px;
+}
+
+.repo1{
+    font-size: 55px;
+}
+
+@media (max-width: 768px) {
+    .rep{
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .par{
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .video{
+        display: block;
+    }
+}
+
+.div5{
+    position: relative;
+    top: 200px;
+    background-color: #f2f2f2;
+    height: 70vh;
+}
+
+.icon1{
+    position: absolute;
+    top: 120px;
+    left: 50px;
+}
+
+.repo2{
+    position: absolute;
+    top: 190px;
+    left: 50px;
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 60px;
+    padding-bottom: 20px;
+}
+
+.par2{
+    position: absolute;
+    top: 260px;
+    left: 50px;
+    font-size: 22px;
+    line-height: 30px;
+    padding-bottom: 50px;
+}
+
+.video2{
+    margin-top: 50px !important;
+}
+
+.div6{
+    position: relative;
+    top: 270px;
+    padding-bottom: 100px;
+}
+
+.pdf2{
+    position: absolute;
+    top: 0;
+    right: 0;
+    text-align: end;
+}
+
+.repo3{
+    font-size: 65px;
+}
+
+.par3{
+    font-size: 26px;
+    line-height: 40px;
+    padding-bottom: 50px;
+}
+
+@media (max-width: 768px) {
+    .par1{
+        font-size: 19px;
+        line-height: 18px;
+        display: inline-block;
+        text-align: start;
+    }
+
+    .video1{
+        display: none;
+    }
+
+    .pdf{
+        font-size: 20px;
+        display: inline-block;
+        text-align: start;
+    }
+
+    .repo1{
+        font-size: 40px;
+    }
+}
